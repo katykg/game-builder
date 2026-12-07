@@ -70,79 +70,66 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  --color-iron: var(--iron);
+  --color-silicon: var(--silicon);
+  --color-aether: var(--aether);
+  --color-power: var(--power);
+  --color-gold: var(--gold);
+  --color-obsidian: var(--obsidian);
+  --color-pod-light: var(--pod-light);
+  --color-pod-ice: var(--pod-ice);
+  --color-pod-ink: var(--pod-ink);
+  --font-display: "Chakra Petch", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
+  /* DEEPGRID: one dark sci-fi theme. Cyan is the system colour; resources own amber/violet/cyan. */
+  color-scheme: dark;
+  --radius: 0.25rem;
+  --background: oklch(0.13 0.02 255);
+  --foreground: oklch(0.93 0.02 230);
+  --card: oklch(0.17 0.025 255);
+  --card-foreground: oklch(0.93 0.02 230);
+  --popover: oklch(0.17 0.025 255);
+  --popover-foreground: oklch(0.93 0.02 230);
+  --primary: oklch(0.85 0.14 200);
+  --primary-foreground: oklch(0.15 0.03 250);
+  --secondary: oklch(0.22 0.03 255);
+  --secondary-foreground: oklch(0.93 0.02 230);
+  --muted: oklch(0.2 0.025 255);
+  --muted-foreground: oklch(0.7 0.03 240);
+  --accent: oklch(0.26 0.04 250);
+  --accent-foreground: oklch(0.93 0.02 230);
+  --destructive: oklch(0.7 0.2 25);
+  --destructive-foreground: oklch(0.98 0.01 25);
+  --border: oklch(0.32 0.04 245);
+  --input: oklch(0.32 0.04 245);
+  --ring: oklch(0.85 0.14 200);
+  --iron: oklch(0.82 0.16 75);
+  --silicon: oklch(0.7 0.2 300);
+  --aether: oklch(0.85 0.14 200);
+  --power: oklch(0.88 0.19 150);
+  --gold: oklch(0.83 0.14 85);
+  --obsidian: oklch(0.17 0.01 270);
+  --pod-light: oklch(0.99 0.01 230);
+  --pod-ice: oklch(0.86 0.07 230);
+  --pod-ink: oklch(0.16 0.02 260);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
   --chart-4: oklch(0.828 0.189 84.429);
   --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.984 0.003 247.858);
-  --sidebar-foreground: oklch(0.129 0.042 264.695);
-  --sidebar-primary: oklch(0.208 0.042 265.755);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.968 0.007 247.896);
-  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
-  --sidebar-border: oklch(0.929 0.013 255.508);
-  --sidebar-ring: oklch(0.704 0.04 256.788);
+  --sidebar: oklch(0.17 0.025 255);
+  --sidebar-foreground: oklch(0.93 0.02 230);
+  --sidebar-primary: oklch(0.85 0.14 200);
+  --sidebar-primary-foreground: oklch(0.15 0.03 250);
+  --sidebar-accent: oklch(0.26 0.04 250);
+  --sidebar-accent-foreground: oklch(0.93 0.02 230);
+  --sidebar-border: oklch(0.32 0.04 245);
+  --sidebar-ring: oklch(0.85 0.14 200);
 }
 
-.dark {
-  color-scheme: dark;
-  --background: oklch(0.129 0.042 264.695);
-  --foreground: oklch(0.984 0.003 247.858);
-  --card: oklch(0.208 0.042 265.755);
-  --card-foreground: oklch(0.984 0.003 247.858);
-  --popover: oklch(0.208 0.042 265.755);
-  --popover-foreground: oklch(0.984 0.003 247.858);
-  --primary: oklch(0.929 0.013 255.508);
-  --primary-foreground: oklch(0.208 0.042 265.755);
-  --secondary: oklch(0.279 0.041 260.031);
-  --secondary-foreground: oklch(0.984 0.003 247.858);
-  --muted: oklch(0.279 0.041 260.031);
-  --muted-foreground: oklch(0.704 0.04 256.788);
-  --accent: oklch(0.279 0.041 260.031);
-  --accent-foreground: oklch(0.984 0.003 247.858);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.551 0.027 264.364);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.208 0.042 265.755);
-  --sidebar-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.279 0.041 260.031);
-  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.551 0.027 264.364);
-}
 
 @layer base {
   * {
@@ -153,4 +140,45 @@
     background-color: var(--color-background);
     color: var(--color-foreground);
   }
+}
+
+/* HUD glass panel used by every floating game panel. */
+@utility panel {
+  background: color-mix(in oklab, var(--card) 86%, transparent);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--primary) 8%, transparent),
+    0 12px 40px -12px oklch(0 0 0 / 70%);
+}
+
+@utility scanlines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    oklch(0 0 0 / 0%) 0,
+    oklch(0 0 0 / 0%) 2px,
+    oklch(0 0 0 / 38%) 3px
+  );
+}
+
+@utility crt-flicker {
+  animation: crt-flicker 3.2s steps(1) infinite;
+}
+
+/* Bright backlit display behind the Synth mannequin. */
+@utility pod-backlight {
+  background:
+    radial-gradient(ellipse at 50% 42%, var(--pod-light) 0%, var(--pod-light) 32%, var(--pod-ice) 78%),
+    var(--pod-ice);
+  color: var(--pod-ink);
+}
+
+@keyframes crt-flicker {
+  0%, 100% { opacity: 0.96; }
+  48% { opacity: 1; }
+  50% { opacity: 0.86; }
+  52% { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crt-flicker { animation: none; }
 }

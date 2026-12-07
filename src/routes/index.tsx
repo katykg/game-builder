@@ -1,23 +1,28 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+import { DeepgridGame } from "@/components/game/DeepgridGame";
+
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "DEEPGRID — Sci-fi automation & AI robotics" },
+      {
+        name: "description",
+        content:
+          "Hand-mine a basalt grid, restore the mainframe, command AI drones in plain language and load AI-written cartridges live.",
+      },
+      { property: "og:title", content: "DEEPGRID — Sci-fi automation & AI robotics" },
+      {
+        property: "og:description",
+        content: "Screeps meets 2D Minecraft: mine, power up, automate and extend the game with AI cartridges.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
+  return <DeepgridGame />;
 }
